@@ -1,0 +1,6 @@
+{
+  "name": "Chandana Jayalath Express",
+  "description": "Interactive bilingual bus fleet showcase, schedule explorer, and seat booking platform for Chandana Jayalath Express featuring Ashok Leyland and Luxury AC coaches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
